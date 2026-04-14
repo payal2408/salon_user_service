@@ -1,0 +1,9 @@
+# .gitignore for user_service
+/.bundle
+/log/*.log
+/tmp/
+/vendor/bundle
+.env
+.env.local
+*.env
+Gemfile.lock
